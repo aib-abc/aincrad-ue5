@@ -1,0 +1,15 @@
+* -text
+*.blend binary
+*.uasset binary
+*.umap binary
+*.png binary
+*.tga binary
+*.fbx binary
+*.cmd text eol=crlf
+*.md text eol=lf
+*.py text eol=lf
+*.html text eol=lf
+*.ps1 text eol=lf
+*.ini text eol=lf
+*.json text eol=lf
+

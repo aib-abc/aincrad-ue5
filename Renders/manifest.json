@@ -1,0 +1,226 @@
+[
+  {
+    "name": "01_Castle",
+    "meshes": 10,
+    "triangles": 533948,
+    "lights": 1,
+    "cameras": 4,
+    "engine": "5.6.1-44394996+++UE5+Release-5.6",
+    "settings": {
+      "r.RayTracing": 1,
+      "r.RayTracing.Shadows": 1,
+      "r.Lumen.HardwareRayTracing": 1,
+      "r.Lumen.HardwareRayTracing.LightingMode": 2,
+      "r.Lumen.Reflections.HardwareRayTracing": 1,
+      "r.ReflectionMethod": 1,
+      "r.DynamicGlobalIlluminationMethod": 1,
+      "r.RayTracing.Culling": 0
+    },
+    "images": [
+      {
+        "camera": "CAM_01  |  浮游城全景",
+        "filename": "Renders/01_Castle/01.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "a7c46fea2755f0bbda819ac15a77621bb4abd6e1b2d7e77326bdaaa7e0a5f3fe"
+      },
+      {
+        "camera": "CAM_02  |  红玉宫",
+        "filename": "Renders/01_Castle/02.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "ec726844bdf40327e336da991b7a5554ff685564d24a0fd22a97505f89d9e577"
+      },
+      {
+        "camera": "CAM_03  |  外环与悬桥",
+        "filename": "Renders/01_Castle/03.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "285e43e27724d371a01e687876fc53ea88cb06c706825aee7c56bc66a7400f8e"
+      },
+      {
+        "camera": "CAM_04  |  苍穹俯视",
+        "filename": "Renders/01_Castle/04.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "7e128253248ef271ccae71b5b92e4dc4c23287100d6039c421edf0aee75c6b81"
+      }
+    ]
+  },
+  {
+    "name": "02_Town",
+    "meshes": 9,
+    "triangles": 671878,
+    "lights": 5,
+    "cameras": 4,
+    "engine": "5.6.1-44394996+++UE5+Release-5.6",
+    "settings": {
+      "r.RayTracing": 1,
+      "r.RayTracing.Shadows": 1,
+      "r.Lumen.HardwareRayTracing": 1,
+      "r.Lumen.HardwareRayTracing.LightingMode": 2,
+      "r.Lumen.Reflections.HardwareRayTracing": 1,
+      "r.ReflectionMethod": 1,
+      "r.DynamicGlobalIlluminationMethod": 1,
+      "r.RayTracing.Culling": 0
+    },
+    "images": [
+      {
+        "camera": "CAM_01  转移门广场",
+        "filename": "Renders/02_Town/01.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "7f3775f6d85eef368280c748d84b89fba05a462c32ff55daaae6168c7dc1aa8a"
+      },
+      {
+        "camera": "CAM_02  中庭俯瞰",
+        "filename": "Renders/02_Town/02.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "582e350927960236c593a3d2264d0c11168e7a2bdf0f9f83d951955fd7847037"
+      },
+      {
+        "camera": "CAM_03  四面钟",
+        "filename": "Renders/02_Town/03.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "a17a61c14e0daa8d849192011f11994b555d75cf792bfed2ba1cc1769280b8fb"
+      },
+      {
+        "camera": "CAM_04  星盘",
+        "filename": "Renders/02_Town/04.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "9602ee69d44792123a03d692729eda294590deeb38a98b9503ea3b28b2aa1751"
+      }
+    ]
+  },
+  {
+    "name": "03_Cabin",
+    "meshes": 14,
+    "triangles": 739367,
+    "lights": 2,
+    "cameras": 4,
+    "engine": "5.6.1-44394996+++UE5+Release-5.6",
+    "settings": {
+      "r.RayTracing": 1,
+      "r.RayTracing.Shadows": 1,
+      "r.Lumen.HardwareRayTracing": 1,
+      "r.Lumen.HardwareRayTracing.LightingMode": 2,
+      "r.Lumen.Reflections.HardwareRayTracing": 1,
+      "r.ReflectionMethod": 1,
+      "r.DynamicGlobalIlluminationMethod": 1,
+      "r.RayTracing.Culling": 0
+    },
+    "images": [
+      {
+        "camera": "CAM_01  木屋与林间石径",
+        "filename": "Renders/03_Cabin/01.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "e6358d3c7c3667540ad9620e912afff4e55afc159be2452a11e4569848fea53f"
+      },
+      {
+        "camera": "CAM_02  湖上归来",
+        "filename": "Renders/03_Cabin/02.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "378d0994e6124650c6227a3aa96838eb82035613246a499ce60e8f5921e051ea"
+      },
+      {
+        "camera": "CAM_03  双人露台",
+        "filename": "Renders/03_Cabin/03.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "8afaf0db1dbdd5f8b726d27345d230c4bc22a7e12abf24725a6df8496a0e6791"
+      },
+      {
+        "camera": "CAM_04  湖心远望",
+        "filename": "Renders/03_Cabin/04.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "562a218019b6e884e67605baa8dd567869211f6ddd4d28b363fbd2642ff9ed1b"
+      }
+    ]
+  },
+  {
+    "name": "04_Labyrinth",
+    "meshes": 6,
+    "triangles": 411382,
+    "lights": 43,
+    "cameras": 4,
+    "engine": "5.6.1-44394996+++UE5+Release-5.6",
+    "settings": {
+      "r.RayTracing": 1,
+      "r.RayTracing.Shadows": 1,
+      "r.Lumen.HardwareRayTracing": 1,
+      "r.Lumen.HardwareRayTracing.LightingMode": 2,
+      "r.Lumen.Reflections.HardwareRayTracing": 1,
+      "r.ReflectionMethod": 1,
+      "r.DynamicGlobalIlluminationMethod": 1,
+      "r.RayTracing.Culling": 0
+    },
+    "images": [
+      {
+        "camera": "CAM_01  |  青焰之厅",
+        "filename": "Renders/04_Labyrinth/01.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "f25f08f002743be8654b9639288fb66d2be4970b998c0432377511a1700c3488"
+      },
+      {
+        "camera": "CAM_02  |  守门兽纹",
+        "filename": "Renders/04_Labyrinth/02.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "803b240299803209225324f3109bb7b1a44cbf82979bdc1b6e49b477caad19e7"
+      },
+      {
+        "camera": "CAM_03  |  黄铜星盘",
+        "filename": "Renders/04_Labyrinth/03.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "2151743d5ff4a7bfc6f0e223997885e3e6872a3faf2b8b01d58cc183e039fede"
+      },
+      {
+        "camera": "CAM_04  |  后殿印记",
+        "filename": "Renders/04_Labyrinth/04.png",
+        "size": [
+          2560,
+          1440
+        ],
+        "sha256": "dee28fda297b81a9e102d1f6d6adaca016d6b827bc463362fbca1b93b4fe2b7f"
+      }
+    ]
+  }
+]
